@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:⚽ VVK Radar
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:389996d84d977c85df6d11a52407e85c2d0d1be5@vvk-radar
-DTSTAMP:20261209T204943Z
+UID:289c83b233ea8f9efa259326ba8bc2169cd6cb17@vvk-radar
+DTSTAMP:20261210T142519Z
 DTSTART;TZID=Europe/Berlin:20261212T193000
 DTEND;TZID=Europe/Berlin:20261212T200000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – ner Wettbewerb %nb%Mitglieder %/nb%-Vorverkauf Freier Vorverkauf 29.11.26 19:30 Uhr Bayer 04 Leverkusen (H) Bundesliga 12.10.26\, 12 Uhr (6 Tickets pro Mitglied) – 02.12.26 20:45 Uhr Eintracht Frankfurt (A) DFB-Pokal 10.1
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:027e1e8651dcc3bb46b099e636b12e7bcf2c4c59@vvk-radar
-DTSTAMP:20261209T204943Z
+DTSTAMP:20261210T142519Z
 DTSTART;TZID=Europe/Berlin:20270127T120000
 DTEND;TZID=Europe/Berlin:20270127T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – &lt\;/td>\\r\\n&lt\;td>Bundesliga&lt\;/td>\\r\\n&lt\;td>11.11.26\, 12 Uhr (6 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan)&lt\;/td>\\r\\n&lt\;/tr>&lt\;tr>&lt\;td>16.01.27&lt\;/td>\\r\\n&lt\;td>15:30 Uhr&l
