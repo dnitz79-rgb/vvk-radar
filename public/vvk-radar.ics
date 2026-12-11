@@ -6,8 +6,39 @@ METHOD:PUBLISH
 X-WR-CALNAME:⚽ VVK Radar
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:289c83b233ea8f9efa259326ba8bc2169cd6cb17@vvk-radar
-DTSTAMP:20261210T142519Z
+UID:fa6dc7cb98c7c012faf68b8bd0d5621360a55b56@vvk-radar
+DTSTAMP:20261211T091339Z
+DTSTART;TZID=Europe/Berlin:20261211T120000
+DTEND;TZID=Europe/Berlin:20261211T123000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – Uhr SC Freiburg (H) Bundesliga 12.11.26\, 12 Uhr (6 Tickets pro Mitglied) – 27.01.27 21:00 Uhr AEK Athen (H) Champions League 30.11.26\, 12 Uhr (6 Tickets pro Mitglied) – tba tba TSG Hoffenheim (H) Bundesliga 13.11.26\, 12 
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60bba00903814a9eb27e6c7b685595a810acada1@vvk-radar
+DTSTAMP:20261211T091339Z
 DTSTART;TZID=Europe/Berlin:20261212T193000
 DTEND;TZID=Europe/Berlin:20261212T200000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – ner Wettbewerb %nb%Mitglieder %/nb%-Vorverkauf Freier Vorverkauf 29.11.26 19:30 Uhr Bayer 04 Leverkusen (H) Bundesliga 12.10.26\, 12 Uhr (6 Tickets pro Mitglied) – 02.12.26 20:45 Uhr Eintracht Frankfurt (A) DFB-Pokal 10.1
@@ -37,11 +68,166 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:c5264076c00bd84a2e2dc25af60dd0c6c65b8bbb@vvk-radar
+DTSTAMP:20261211T091339Z
+DTSTART;TZID=Europe/Berlin:20261219T120000
+DTEND;TZID=Europe/Berlin:20261219T123000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – 04 Leverkusen (H) Bundesliga 12.10.26\, 12 Uhr (6 Tickets pro Mitglied) – 02.12.26 20:45 Uhr Eintracht Frankfurt (A) DFB-Pokal 10.11.26\, 12 Uhr (2 Tickets pro Mitglied) – 06.12.26 15:30 Uhr FC Schalke 04 (A) Bundesliga 17
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:641e6d424520c650fb8aa448e68c15675bdd9475@vvk-radar
+DTSTAMP:20261211T091339Z
+DTSTART;TZID=Europe/Berlin:20270108T050000
+DTEND;TZID=Europe/Berlin:20270108T053000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – 5 Uhr Eintracht Frankfurt (A) DFB-Pokal 10.11.26\, 12 Uhr (2 Tickets pro Mitglied) – 06.12.26 15:30 Uhr FC Schalke 04 (A) Bundesliga 17.11.26\, 12 Uhr (2 Tickets pro Mitglied) – 09.12.26 21:00 Uhr Inter Mailand (H) Champio
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71713de1d96236e773ee840259013d9ed4a1f973@vvk-radar
+DTSTAMP:20261211T091339Z
+DTSTART;TZID=Europe/Berlin:20270116T120000
+DTEND;TZID=Europe/Berlin:20270116T123000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – a 17.11.26\, 12 Uhr (2 Tickets pro Mitglied) – 09.12.26 21:00 Uhr Inter Mailand (H) Champions League 30.10.26\, 12 Uhr (4 Tickets pro Mitglied) – 12.12.26 15:30 Uhr FC Augsburg (H) Bundesliga 09.11.26\, 12 Uhr (6 Tickets pr
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9f0c9a84169110afec328e81543ef560abfc6c56@vvk-radar
+DTSTAMP:20261211T091339Z
+DTSTART;TZID=Europe/Berlin:20270119T120000
+DTEND;TZID=Europe/Berlin:20270119T123000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – ed) 16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan) 16.01.27 15:30 Uhr SC Freiburg (H) Bundesliga 12.11.26\, 12 Uhr (6 Tickets pro Mitglied) – 27.01.27 21:00 Uhr AEK Athen (H) Champions League 30.11.26\, 12 Uhr (6 Tickets pro Mit
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:027e1e8651dcc3bb46b099e636b12e7bcf2c4c59@vvk-radar
-DTSTAMP:20261210T142519Z
+DTSTAMP:20261211T091339Z
 DTSTART;TZID=Europe/Berlin:20270127T120000
 DTEND;TZID=Europe/Berlin:20270127T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – &lt\;/td>\\r\\n&lt\;td>Bundesliga&lt\;/td>\\r\\n&lt\;td>11.11.26\, 12 Uhr (6 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan)&lt\;/td>\\r\\n&lt\;/tr>&lt\;tr>&lt\;td>16.01.27&lt\;/td>\\r\\n&lt\;td>15:30 Uhr&l
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:540f791b41c4b88d4a87d529c6b1afc9052a1822@vvk-radar
+DTSTAMP:20261211T091339Z
+DTSTART;TZID=Europe/Berlin:20270127T120000
+DTEND;TZID=Europe/Berlin:20270127T123000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – ns League 30.10.26\, 12 Uhr (4 Tickets pro Mitglied) – 12.12.26 15:30 Uhr FC Augsburg (H) Bundesliga 09.11.26\, 12 Uhr (6 Tickets pro Mitglied) – 19.12.26 18:30 Uhr Leipzig (A) Bundesliga 20.11.26\, 12 Uhr (2 Tickets pro Mi
 DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
 URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
 STATUS:CONFIRMED
