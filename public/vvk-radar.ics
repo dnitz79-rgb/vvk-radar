@@ -6,39 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:⚽ VVK Radar
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:060357825dea3526ef8665c946bb0ebc9bfa70a5@vvk-radar
-DTSTAMP:20261212T055151Z
-DTSTART;TZID=Europe/Berlin:20261212T120000
-DTEND;TZID=Europe/Berlin:20261212T123000
-SUMMARY:🔥 UEFA Champions League – BVB | VVK – (6 Tickets pro BVB-Fan)&lt\;/td>\\r\\n&lt\;/tr>&lt\;tr>&lt\;td>tba&lt\;/td>\\r\\n&lt\;td>tba&lt\;/td>\\r\\n&lt\;td>TSG Hoffenheim (H)&lt\;/td>\\r\\n&lt\;td>Bundesliga&lt\;/td>\\r\\n&lt\;td>13.11.26\, 12 Uhr (6 Tickets pro Mitglied)&lt\;/td>\\r\\n
-DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
-URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-P5D
-ACTION:DISPLAY
-DESCRIPTION:🔔 VVK in 5 Tagen
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:🔔 VVK in 3 Tagen
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:🔔 VVK MORGEN
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🚨 VVK startet in 30 Minuten
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:22496e0698395ff011443472af2bcea491a9690b@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20261214T203000
 DTEND;TZID=Europe/Berlin:20261214T210000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – .01.27 20:30 Uhr FSV Mainz 05 (H) Bundesliga 11.11.26\, 12 Uhr (6 Tickets pro Mitglied) 16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan) 12.01.27 20:30 Uhr 1. FC Köln (A) Bundesliga 07.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 16.
@@ -69,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:01b306c0ebdd785c8490bd842ec450c577be3d44@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20261216T183000
 DTEND;TZID=Europe/Berlin:20261216T190000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – \;/td>\\r\\n&lt\;td>18:30 Uhr&lt\;/td>\\r\\n&lt\;td>Hamburger SV (A)&lt\;/td>\\r\\n&lt\;td>Bundesliga&lt\;/td>\\r\\n&lt\;td>14.12.26\, 12 Uhr (2 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>&amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; &amp\;nbs
@@ -100,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:840d4ee43e6ca1115b22143c88746e7cff566311@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20261216T203000
 DTEND;TZID=Europe/Berlin:20261216T210000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – 20:30 Uhr 1. FC Köln (A) Bundesliga 07.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 16.01.27 15:30 Uhr SC Freiburg (H) Bundesliga 12.11.26\, 12 Uhr (6 Tickets pro Mitglied) – 19.01.27 21:00 Uhr Aston Villa (A) Champions Leagu
@@ -131,7 +100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cc3ac2e244fca7b9ca924ce34fce2a4d89ead30d@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20261219T120000
 DTEND;TZID=Europe/Berlin:20261219T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – \\r\\n&lt\;td>TSG Hoffenheim (H)&lt\;/td>\\r\\n&lt\;td>Bundesliga&lt\;/td>\\r\\n&lt\;td>13.11.26\, 12 Uhr (6 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan)&lt\;/td>\\r\\n&lt\;/tr>&lt\;/tbody>&lt\;/table>\\
@@ -162,7 +131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:df7c4a79855910e9b6e33dd4ae03d9ba5c6cb802@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20270108T120000
 DTEND;TZID=Europe/Berlin:20270108T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – 12 Uhr (6 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan)&lt\;/td>\\r\\n&lt\;/tr>&lt\;/tbody>&lt\;/table>\\r\\n&#34\;}}" id="table-af33720c80" class="cmp-text" hidden> Datum Anstoß Gegner Wettbewe
@@ -193,7 +162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:704e6ae4c6e502816a70853516a65f8206cd46ef@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20270112T153000
 DTEND;TZID=Europe/Berlin:20270112T160000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – le>\\r\\n&#34\;}}" id="table-af33720c80" class="cmp-text" hidden> Datum Anstoß Gegner Wettbewerb %nb%Mitglieder %/nb%-Vorverkauf Freier Vorverkauf 12.12.26 15:30 Uhr FC Augsburg (H) Bundesliga 09.11.26\, 12 Uhr (6 Tickets pr
@@ -224,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:13b11fa925abeca575fb3acbba405f33cb1b84f3@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20270116T153000
 DTEND;TZID=Europe/Berlin:20270116T160000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – werb %nb%Mitglieder %/nb%-Vorverkauf Freier Vorverkauf 12.12.26 15:30 Uhr FC Augsburg (H) Bundesliga 09.11.26\, 12 Uhr (6 Tickets pro Mitglied) – 19.12.26 18:30 Uhr Leipzig (A) Bundesliga 20.11.26\, 12 Uhr (2 Tickets pro M
@@ -255,7 +224,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8380046724f03c4d7dbf4309daf6de9a0ec3e880@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20270119T120000
 DTEND;TZID=Europe/Berlin:20270119T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – Bundesliga 09.11.26\, 12 Uhr (6 Tickets pro Mitglied) – 19.12.26 18:30 Uhr Leipzig (A) Bundesliga 20.11.26\, 12 Uhr (2 Tickets pro Mitglied) – 08.01.27 20:30 Uhr FSV Mainz 05 (H) Bundesliga 11.11.26\, 12 Uhr (6 Tickets pro 
@@ -286,7 +255,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:650593f2a6b18d84a139396d460f352411ac1887@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20270119T183000
 DTEND;TZID=Europe/Berlin:20270119T190000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – d) – 23.01.27 18:30 Uhr Hamburger SV (A) Bundesliga 14.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 27.01.27 21:00 Uhr AEK Athen (H) Champions League 30.11.26\, 12 Uhr (6 Tickets pro Mitglied) 16.12.26\, 12 Uhr (6 Tickets pro 
@@ -317,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:90db4053a0781bc573e76f3028be91b20d5b8ac9@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20270123T120000
 DTEND;TZID=Europe/Berlin:20270123T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – 20.11.26\, 12 Uhr (2 Tickets pro Mitglied) – 08.01.27 20:30 Uhr FSV Mainz 05 (H) Bundesliga 11.11.26\, 12 Uhr (6 Tickets pro Mitglied) 16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan) 12.01.27 20:30 Uhr 1. FC Köln (A) Bundesliga 0
@@ -348,7 +317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:53c0ae1240b465bd3fe0034a45f68684f4d490f2@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20270127T120000
 DTEND;TZID=Europe/Berlin:20270127T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – pions League&lt\;/td>\\r\\n&lt\;td>11.12.26\, 12 Uhr (2 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>&amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; –&lt\;/td>\\r\\n&lt\;/tr>&lt\;tr>&lt\;td>23.01.27&lt\;/td>\\r\\n&lt\;td>18:30 Uhr&lt
@@ -379,7 +348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e5f95ef2883dc0d5e2cab80864cd991605672df@vvk-radar
-DTSTAMP:20261212T055151Z
+DTSTAMP:20261212T220347Z
 DTSTART;TZID=Europe/Berlin:20270127T120000
 DTEND;TZID=Europe/Berlin:20270127T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – 11.11.26\, 12 Uhr (6 Tickets pro Mitglied) 16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan) 12.01.27 20:30 Uhr 1. FC Köln (A) Bundesliga 07.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 16.01.27 15:30 Uhr SC Freiburg (H) Bundesliga 12
