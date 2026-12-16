@@ -6,8 +6,39 @@ METHOD:PUBLISH
 X-WR-CALNAME:⚽ VVK Radar
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
+UID:fc4100c545e5dac56ca7505c3c8950581f0581da@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20261216T120000
+DTEND;TZID=Europe/Berlin:20261216T123000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – .26\, 12 Uhr (6 Tickets pro Mitglied) 16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan) Zum Ticketshop Ticket-News Am Mittwoch\, 27. Januar 2027\, um 21 Uhr entscheidet sich im SIGNAL IDUNA PARK gegen AEK Athen\, wie es für Borussia 
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:01b306c0ebdd785c8490bd842ec450c577be3d44@vvk-radar
-DTSTAMP:20261215T100312Z
+DTSTAMP:20261216T055620Z
 DTSTART;TZID=Europe/Berlin:20261216T183000
 DTEND;TZID=Europe/Berlin:20261216T190000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – \;/td>\\r\\n&lt\;td>18:30 Uhr&lt\;/td>\\r\\n&lt\;td>Hamburger SV (A)&lt\;/td>\\r\\n&lt\;td>Bundesliga&lt\;/td>\\r\\n&lt\;td>14.12.26\, 12 Uhr (2 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>&amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; &amp\;nbs
@@ -37,8 +68,8 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:75ec78770e6681536f530c70e4c01f1255c689f8@vvk-radar
-DTSTAMP:20261215T100312Z
+UID:ff0ea9e157cbc080f92cb9c13472f578ddcdeebf@vvk-radar
+DTSTAMP:20261216T055620Z
 DTSTART;TZID=Europe/Berlin:20261216T203000
 DTEND;TZID=Europe/Berlin:20261216T210000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – 20:30 Uhr 1. FC Köln (A) Bundesliga 07.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 16.01.27 15:30 Uhr SC Freiburg (H) Bundesliga 12.11.26\, 12 Uhr (6 Tickets pro Mitglied) – 19.01.27 21:00 Uhr Aston Villa (A) Champions Leagu
@@ -68,8 +99,163 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:97f16d770138610bd07c1568cb876643c01ddfcb@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20261216T210000
+DTEND;TZID=Europe/Berlin:20261216T213000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – \;:true\,&#34\;dataType&#34\;:&#34\;string&#34\;\,&#34\;name&#34\;:&#34\;teaserText&#34\;\,&#34\;html&#34\;:&#34\;&lt\;p>Am Mittwoch\, 27. Januar 2027\, um 21 Uhr entscheidet sich im SIGNAL IDUNA PARK gegen AEK Athen\, wie es für Borussia 
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2a0d9c5ee8b61949f9e1c05a88137e0e9845dffe@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20261216T210000
+DTEND;TZID=Europe/Berlin:20261216T213000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – ub!&lt\;\\/p>\\n&#34\;\,&#34\;title&#34\;:&#34\;Teaser Text&#34\;\,&#34\;multiValue&#34\;:false\,&#34\;value&#34\;:&#34\;Am Mittwoch\, 27. Januar 2027\, um 21 Uhr entscheidet sich im SIGNAL IDUNA PARK gegen AEK Athen\, wie es für Borussia 
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d072de38a07abf394daf79f8f0e82cd225ac8a8@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20261216T210000
+DTEND;TZID=Europe/Berlin:20261216T213000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – t/plain&#34\;}\,&#34\;dataLayer&#34\;:{&#34\;editable-1ab3c06345&#34\;:{&#34\;dc:description&#34\;:&#34\;&lt\;p&gt\;Am Mittwoch\, 27. Januar 2027\, um 21 Uhr entscheidet sich im SIGNAL IDUNA PARK gegen AEK Athen\, wie es für Borussia 
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cd031281c1759523f5d601e6b1ccd0cc69e58c6e@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20261216T210000
+DTEND;TZID=Europe/Berlin:20261216T213000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – rue\,&#34\;dataType&#34\;:&#34\;string&#34\;\,&#34\;name&#34\;:&#34\;teaserText&#34\;\,&#34\;html&#34\;:&#34\;&lt\;p&gt\;Am Mittwoch\, 27. Januar 2027\, um 21 Uhr entscheidet sich im SIGNAL IDUNA PARK gegen AEK Athen\, wie es für Borussia 
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb1db83e1525f146ab3c918b231ab0353b9eff0@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20261216T210000
+DTEND;TZID=Europe/Berlin:20261216T213000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – &lt\;\\/p&gt\;\\n&#34\;\,&#34\;title&#34\;:&#34\;Teaser Text&#34\;\,&#34\;multiValue&#34\;:false\,&#34\;value&#34\;:&#34\;Am Mittwoch\, 27. Januar 2027\, um 21 Uhr entscheidet sich im SIGNAL IDUNA PARK gegen AEK Athen\, wie es für Borussia 
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:cc3ac2e244fca7b9ca924ce34fce2a4d89ead30d@vvk-radar
-DTSTAMP:20261215T100312Z
+DTSTAMP:20261216T055620Z
 DTSTART;TZID=Europe/Berlin:20261219T120000
 DTEND;TZID=Europe/Berlin:20261219T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – \\r\\n&lt\;td>TSG Hoffenheim (H)&lt\;/td>\\r\\n&lt\;td>Bundesliga&lt\;/td>\\r\\n&lt\;td>13.11.26\, 12 Uhr (6 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan)&lt\;/td>\\r\\n&lt\;/tr>&lt\;/tbody>&lt\;/table>\\
@@ -100,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:df7c4a79855910e9b6e33dd4ae03d9ba5c6cb802@vvk-radar
-DTSTAMP:20261215T100312Z
+DTSTAMP:20261216T055620Z
 DTSTART;TZID=Europe/Berlin:20270108T120000
 DTEND;TZID=Europe/Berlin:20270108T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – 12 Uhr (6 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan)&lt\;/td>\\r\\n&lt\;/tr>&lt\;/tbody>&lt\;/table>\\r\\n&#34\;}}" id="table-af33720c80" class="cmp-text" hidden> Datum Anstoß Gegner Wettbewe
@@ -130,8 +316,8 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:704e6ae4c6e502816a70853516a65f8206cd46ef@vvk-radar
-DTSTAMP:20261215T100312Z
+UID:a71b9f4b3f61e88d28ad7a5aaf6ccbd7052d7504@vvk-radar
+DTSTAMP:20261216T055620Z
 DTSTART;TZID=Europe/Berlin:20270112T153000
 DTEND;TZID=Europe/Berlin:20270112T160000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – le>\\r\\n&#34\;}}" id="table-af33720c80" class="cmp-text" hidden> Datum Anstoß Gegner Wettbewerb %nb%Mitglieder %/nb%-Vorverkauf Freier Vorverkauf 12.12.26 15:30 Uhr FC Augsburg (H) Bundesliga 09.11.26\, 12 Uhr (6 Tickets pr
@@ -161,8 +347,8 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0933b9d5c292b49589f836ba84e1d5b5ba5a8103@vvk-radar
-DTSTAMP:20261215T100312Z
+UID:e4d11d79615606df04a0f1df884c9120ade226ff@vvk-radar
+DTSTAMP:20261216T055620Z
 DTSTART;TZID=Europe/Berlin:20270116T153000
 DTEND;TZID=Europe/Berlin:20270116T160000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – werb %nb%Mitglieder %/nb%-Vorverkauf Freier Vorverkauf 12.12.26 15:30 Uhr FC Augsburg (H) Bundesliga 09.11.26\, 12 Uhr (6 Tickets pro Mitglied) – 19.12.26 18:30 Uhr Leipzig (A) Bundesliga 20.11.26\, 12 Uhr (2 Tickets pro M
@@ -192,11 +378,11 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:756fd4408a6c903d6fd191f87f31ee801d32c601@vvk-radar
-DTSTAMP:20261215T100312Z
-DTSTART;TZID=Europe/Berlin:20270119T120000
-DTEND;TZID=Europe/Berlin:20270119T123000
-SUMMARY:🔥 UEFA Champions League – BVB | VVK – Bundesliga 09.11.26\, 12 Uhr (6 Tickets pro Mitglied) – 19.12.26 18:30 Uhr Leipzig (A) Bundesliga 20.11.26\, 12 Uhr (2 Tickets pro Mitglied) – 08.01.27 20:30 Uhr FSV Mainz 05 (H) Bundesliga 11.11.26\, 12 Uhr (6 Tickets pro 
+UID:4940aa4b5def78502520561f7099a0c1d1b2591c@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20270127T091300
+DTEND;TZID=Europe/Berlin:20270127T094300
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – ean&#34\;}\,&#34\;showDate&#34\;:{&#34\;multiLine&#34\;:false\,&#34\;dataType&#34\;:&#34\;calendar&#34\;\,&#34\;name&#34\;:&#34\;showDate&#34\;\,&#34\;title&#34\;:&#34\;Show Date and Time (CET)&#34\;\,&#34\;multiValue&#34\;:false\,&#34\;value&#34
 DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
 URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
 STATUS:CONFIRMED
@@ -223,42 +409,11 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2c2d7ac634b75d58aaf09cb287bee45f495c62b4@vvk-radar
-DTSTAMP:20261215T100312Z
-DTSTART;TZID=Europe/Berlin:20270123T120000
-DTEND;TZID=Europe/Berlin:20270123T123000
-SUMMARY:🔥 UEFA Champions League – BVB | VVK – 20.11.26\, 12 Uhr (2 Tickets pro Mitglied) – 08.01.27 20:30 Uhr FSV Mainz 05 (H) Bundesliga 11.11.26\, 12 Uhr (6 Tickets pro Mitglied) 16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan) 12.01.27 20:30 Uhr 1. FC Köln (A) Bundesliga 0
-DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
-URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-P5D
-ACTION:DISPLAY
-DESCRIPTION:🔔 VVK in 5 Tagen
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:🔔 VVK in 3 Tagen
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:🔔 VVK MORGEN
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🚨 VVK startet in 30 Minuten
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c0fcb2ae2197e47d3a110ac26efc0c0bf965a4e7@vvk-radar
-DTSTAMP:20261215T100312Z
-DTSTART;TZID=Europe/Berlin:20270123T183000
-DTEND;TZID=Europe/Berlin:20270123T190000
-SUMMARY:🔥 UEFA Champions League – BVB | VVK – ed) – 23.01.27 18:30 Uhr Hamburger SV (A) Bundesliga 14.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 27.01.27 21:00 Uhr AEK Athen (H) Champions League 30.11.26\, 12 Uhr (6 Tickets pro Mitglied) 16.12.26\, 12 Uhr (6 Tickets pro
+UID:8d2b235668b8c04591d407236e1695dad1f70e4e@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20270127T091300
+DTEND;TZID=Europe/Berlin:20270127T094300
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – &#34\;}\,&#34\;showDate&#34\;:{&#34\;multiLine&#34\;:false\,&#34\;dataType&#34\;:&#34\;calendar&#34\;\,&#34\;name&#34\;:&#34\;showDate&#34\;\,&#34\;title&#34\;:&#34\;Show Date and Time (CET)&#34\;\,&#34\;multiValue&#34\;:false\,&#34\;value&#34\;:&
 DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
 URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
 STATUS:CONFIRMED
@@ -286,7 +441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:53c0ae1240b465bd3fe0034a45f68684f4d490f2@vvk-radar
-DTSTAMP:20261215T100312Z
+DTSTAMP:20261216T055620Z
 DTSTART;TZID=Europe/Berlin:20270127T120000
 DTEND;TZID=Europe/Berlin:20270127T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – pions League&lt\;/td>\\r\\n&lt\;td>11.12.26\, 12 Uhr (2 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>&amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; –&lt\;/td>\\r\\n&lt\;/tr>&lt\;tr>&lt\;td>23.01.27&lt\;/td>\\r\\n&lt\;td>18:30 Uhr&lt
@@ -316,11 +471,104 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1b9ccd6c3b855f6da65026e7df8b03ed7a30e2a2@vvk-radar
-DTSTAMP:20261215T100312Z
+UID:56033e57e4b77c00ad8a8a7c002a0c319c63b869@vvk-radar
+DTSTAMP:20261216T055620Z
 DTSTART;TZID=Europe/Berlin:20270127T120000
 DTEND;TZID=Europe/Berlin:20270127T123000
-SUMMARY:🔥 UEFA Champions League – BVB | VVK – 11.11.26\, 12 Uhr (6 Tickets pro Mitglied) 16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan) 12.01.27 20:30 Uhr 1. FC Köln (A) Bundesliga 07.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 16.01.27 15:30 Uhr SC Freiburg (H) Bundesliga 12
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – (A) Champions League 11.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 23.01.27 18:30 Uhr Hamburger SV (A) Bundesliga 14.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 27.01.27 21:00 Uhr AEK Athen (H) Champions League 30.11.26\, 12 U
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f420ce0d18dcdf187ea8256f60c1d720c1e4344e@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20270127T120000
+DTEND;TZID=Europe/Berlin:20270127T123000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – r Borussia Dortmund in der UEFA Champions League weitergeht. Schafft der BVB den Einzug in die Play-offs? Geht es sogar auf direktem Wege ins Achtelfinale? Seid beim achten und letzten Spiel der Ligaphase dabei und siche
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:50fc42a2f2eba355e4003f89bd9ea0b737847c95@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20270127T120000
+DTEND;TZID=Europe/Berlin:20270127T123000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – orussia Dortmund in der UEFA Champions League weitergeht. Schafft der BVB den Einzug in die Play-offs? Geht es sogar auf direktem Wege ins Achtelfinale? Seid beim achten und letzten Spiel der Ligaphase dabei und sichert 
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9fbd51eeccdd7f5106a0a63208b5a8ca79fc83ad@vvk-radar
+DTSTAMP:20261216T055620Z
+DTSTART;TZID=Europe/Berlin:20270127T210000
+DTEND;TZID=Europe/Berlin:20270127T213000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – e&#34\;:false\,&#34\;value&#34\;:false\,&#34\;exportedType&#34\;:&#34\;boolean&#34\;}}"> {&#34\;subCategory&#34\;:{&#34\;multiLine&#34\;:false\,&#34\;dataType&#34\;:&#34\;string&#34\;\,&#34\;name&#34\;:&#34\;subCategory&#34\;\,&#34\;title&#34\;:&
 DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
 URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
 STATUS:CONFIRMED
