@@ -7,7 +7,7 @@ X-WR-CALNAME:⚽ VVK Radar
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:bfd419292087e76dfa4b83dab4a7f12f6023ad29@vvk-radar
-DTSTAMP:20270102T060215Z
+DTSTAMP:20270102T133746Z
 DTSTART;TZID=Europe/Berlin:20270108T120000
 DTEND;TZID=Europe/Berlin:20270108T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – /td>\\r\\n&lt\;td>TSG Hoffenheim (H)&lt\;/td>\\r\\n&lt\;td>Bundesliga&lt\;/td>\\r\\n&lt\;td>13.11.26\, 12 Uhr (6 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan)&lt\;/td>\\r\\n&lt\;/tr>&lt\;/tbody>&lt\;/tab
@@ -37,8 +37,39 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5349ca73f1c3ba5b2a5053f20f4a93c9ea6a69f3@vvk-radar
-DTSTAMP:20270102T060215Z
+UID:c395ccecbb5a4dbbbc03c8a52d6b2c88e691a8e5@vvk-radar
+DTSTAMP:20270102T133746Z
+DTSTART;TZID=Europe/Berlin:20270108T183000
+DTEND;TZID=Europe/Berlin:20270108T190000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – kets pro Mitglied) – 23.01.27 18:30 Uhr Hamburger SV (A) Bundesliga 14.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 27.01.27 21:00 Uhr AEK Athen (H) Champions League 30.11.26\, 12 Uhr (6 Tickets pro Mitglied) 16.12.26\, 12 Uhr
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e4cfb9f1adb97c8c046e1f0ac824768aba21047b@vvk-radar
+DTSTAMP:20270102T133746Z
 DTSTART;TZID=Europe/Berlin:20270112T120000
 DTEND;TZID=Europe/Berlin:20270112T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – \\r\\n&lt\;td>16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan)&lt\;/td>\\r\\n&lt\;/tr>&lt\;/tbody>&lt\;/table>\\r\\n&#34\;}}" id="table-af33720c80" class="cmp-text" hidden> Datum Anstoß Gegner Wettbewerb %nb%Mitglieder %/nb%-Vorverkauf Frei
@@ -68,8 +99,8 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e7dc6869adab8f86ed1b618f10f551de3db44b1f@vvk-radar
-DTSTAMP:20270102T060215Z
+UID:bf84c6750a229fc0618f5202ca148ae4a6193bc0@vvk-radar
+DTSTAMP:20270102T133746Z
 DTSTART;TZID=Europe/Berlin:20270116T183000
 DTEND;TZID=Europe/Berlin:20270116T190000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – ble>\\r\\n&#34\;}}" id="table-af33720c80" class="cmp-text" hidden> Datum Anstoß Gegner Wettbewerb %nb%Mitglieder %/nb%-Vorverkauf Freier Vorverkauf 19.12.26 18:30 Uhr Leipzig (A) Bundesliga 20.11.26\, 12 Uhr (2 Tickets pro M
@@ -99,8 +130,8 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:76befce1dbfdc110b62dc578c93469fb30c52824@vvk-radar
-DTSTAMP:20270102T060215Z
+UID:86ce27766ec3eb588ed0199763f7449eb75ecd19@vvk-radar
+DTSTAMP:20270102T133746Z
 DTSTART;TZID=Europe/Berlin:20270119T183000
 DTEND;TZID=Europe/Berlin:20270119T190000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – werb %nb%Mitglieder %/nb%-Vorverkauf Freier Vorverkauf 19.12.26 18:30 Uhr Leipzig (A) Bundesliga 20.11.26\, 12 Uhr (2 Tickets pro Mitglied) – 08.01.27 20:30 Uhr FSV Mainz 05 (H) Bundesliga 11.11.26\, 12 Uhr (6 Tickets pro 
@@ -130,11 +161,73 @@ DESCRIPTION:🚨 VVK startet in 30 Minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:589177233e132d1ce0d0cba6d7ad92c90d45cfb7@vvk-radar
+DTSTAMP:20270102T133746Z
+DTSTART;TZID=Europe/Berlin:20270123T120000
+DTEND;TZID=Europe/Berlin:20270123T123000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – 20.11.26\, 12 Uhr (2 Tickets pro Mitglied) – 08.01.27 20:30 Uhr FSV Mainz 05 (H) Bundesliga 11.11.26\, 12 Uhr (6 Tickets pro Mitglied) 16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan) 12.01.27 20:30 Uhr 1. FC Köln (A) Bundesliga 0
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:53c0ae1240b465bd3fe0034a45f68684f4d490f2@vvk-radar
-DTSTAMP:20270102T060215Z
+DTSTAMP:20270102T133746Z
 DTSTART;TZID=Europe/Berlin:20270127T120000
 DTEND;TZID=Europe/Berlin:20270127T123000
 SUMMARY:🔥 UEFA Champions League – BVB | VVK – pions League&lt\;/td>\\r\\n&lt\;td>11.12.26\, 12 Uhr (2 Tickets pro Mitglied)&lt\;/td>\\r\\n&lt\;td>&amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; &amp\;nbsp\; –&lt\;/td>\\r\\n&lt\;/tr>&lt\;tr>&lt\;td>23.01.27&lt\;/td>\\r\\n&lt\;td>18:30 Uhr&lt
+DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P5D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 5 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK in 3 Tagen
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:🔔 VVK MORGEN
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚨 VVK startet in 30 Minuten
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:61d8148e85f39c5f2943ccec5fb13a655b23edcc@vvk-radar
+DTSTAMP:20270102T133746Z
+DTSTART;TZID=Europe/Berlin:20270127T120000
+DTEND;TZID=Europe/Berlin:20270127T123000
+SUMMARY:🔥 UEFA Champions League – BVB | VVK – 11.11.26\, 12 Uhr (6 Tickets pro Mitglied) 16.11.26\, 12 Uhr (6 Tickets pro BVB-Fan) 12.01.27 20:30 Uhr 1. FC Köln (A) Bundesliga 07.12.26\, 12 Uhr (2 Tickets pro Mitglied) – 16.01.27 15:30 Uhr SC Freiburg (H) Bundesliga 12
 DESCRIPTION:Art: vvk\\nQuelle: https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
 URL:https://www.bvb.de/de/de/tickets/ticket-informationen/vorverkaufstermine.html
 STATUS:CONFIRMED
